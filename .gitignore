@@ -1,0 +1,70 @@
+# SSH Keys - DO NOT COMMIT
+id_rsa
+id_rsa.pub
+vm_key
+vm_key.pub
+gcp_key.txt
+*.pem
+*.key
+
+# Cloud-init files (may contain keys)
+user-data
+meta-data
+*-seed.img
+
+# VM disk images
+*.qcow2
+*.img
+*.iso
+
+# Downloaded cloud images
+*-cloudimg-*.img
+ubuntu-*.img
+jammy-*.img
+
+# VM management
+*.pid
+start-*.sh
+stop-*.sh
+
+# Result files
+#*-results.csv
+*.log
+experiment.log
+
+# Plot output
+all-results-plot.png
+*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+temp
+tmp/
+
+Assignment1-Slides.pdf
+Assignment1.pdf
+COMMAND_GUIDE.md
+DETAILED_WORKFLOW.md
+ANSWERS.txt
+QUICKSTART.md
+README.md
+VISUAL_WORKFLOW.md
+c3-native-results.csv
+execute-experiments.sh
+upload-to-vms.sh
+
